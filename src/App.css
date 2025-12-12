@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.bg-primary {
+    background: rgb(68, 162, 190);
+}
+
+.bg-secondary {
+    background: rgb(68, 162, 190);
+}
+
+.bg-secondary1 {
+    background: #122d3f;
+}
+
+.mobile-nav {
+    @apply fixed top-16  ;
+}
+
+.mobile-nav li {
+    @apply w-full h-full text-center py-2 border-b-2;
+}
+
+.menu{
+    font-size: 17px;
+}
+
+.menu1{
+    font-size: 14px;
+}
+
+.project-desc {
+    @apply absolute left-0 right-0 bottom-0 top-0 bg-secondary1 opacity-0 duration-500 hover:opacity-100;
+}
+
+.button {
+    @apply bg-primary px-4 py-2 font-bold hover:border-2 border-cyan-300 rounded;
+}
+
+.button1 {
+    @apply bg-gradient-to-r from-cyan-800 to-cyan-600 px-4 py-1 font-semibold rounded-full;
+}
+
+.button2 {
+    @apply font-bold rounded;
+}
+
+.button3 {
+    @apply  px-2 py-1 font-semibold rounded-full;
+}
+
+html {
+    scroll-behavior: smooth;
+}
