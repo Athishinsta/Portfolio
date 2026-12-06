@@ -3,13 +3,13 @@ import AboutImg from '../assets/Athish bgr.png'
 export default function About() {
     const info = [
         {
-            line: "I am Athish M , I am Currently Pursuing my 4th year of Bachelor's Degree in Computer Science Engineering in Hindusthan College of Engineering and Technology , Coimbatore."  
+            line: "I am Athish M , I have completed my Bachelor's Degree in Computer Science Engineering from Hindusthan College of Engineering and Technology , Coimbatore."  
         },
         {
-            line: "I am Familiar with the Programming Languages like HTML , CSS ,Javascript , React.js , Tailwind CSS , Bootstrap , Java , Python. and Databases like MySQL , MongoDB. And I also have an Interrest in Video Editing , Photo Editing , Logo designing."
+            line: "I am Familiar with Web Technologies like HTML , CSS ,Javascript , React.js , Tailwind CSS , Bootstrap , Java . and Databases like MySQL , MongoDB. I have also worked with frameworks like Spring Boot and Node.js."
         },
         {
-            line: "I am a Proactive and goal-oriented fresher with strong time management and problem-solving skills. Known for reliability, adaptability, and a quick ability to learn new technologies. Dedicated to using these strengths for professional growth and contributing effectively towards the success."
+            line: "Aspiring Java Full Stack Developer with hands-on experience in Java, MySQL and Web Technologies. Passionate about building scalable and user-friendly web applications. Dedicated to using these strengths for professional growth and contributing effectively towards the success."
         }
     ];
 

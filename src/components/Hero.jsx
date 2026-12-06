@@ -4,7 +4,7 @@ import { FaArrowRight } from "react-icons/fa";
 export default function Hero() {
     const config = {
         subtitle: "Computer Science Student  |  Aspiring Full-Stack Developer",
-        Link: "https://drive.google.com/file/d/1pslMek9Zjg6VfDfPUrMae8A2tNjn5rHJ/view?usp=drivesdk",
+        Link: "https://drive.google.com/file/d/1KCA792OoeoLdkSyHuAKjGkJqGWq_31ZE/view?usp=drivesdk",
         Link2: "#projects"
     }
 
