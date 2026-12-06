@@ -10,7 +10,7 @@ export default function Projects() {
         projects: [
             {
                 image: WebsiteImg1,
-                description: "SkillExchange is a web-based platform that allows users to share their skills, explore skills, and connect with people who are interested in learning or exchanging skills.",
+                description: "A web-based platform that allows users to share their skills, explore skills, and exchange skills.",
                 name: "SkillExchange Website",
                 tech: ['HTML5', 'CSS3', 'Javascript', 'Bootstrap', 'Java', 'Java-servlets', 'JDBC', 'REST API', 'MySQL'],
                 link: 'https://github.com/Athishinsta/SkillExchange.git'
@@ -24,10 +24,10 @@ export default function Projects() {
             },
             {
                 image: WebsiteImg3,
-                description: "Basic E-commerce Website for online shopping experience, Built with MERN Stack.",
+                description: "Simple E-commerce Website for Modern online shopping, simple and fast, Built with MERN Stack.",
                 name: "E-commerce Website",
-                tech: ['React', 'Tailwindcss', 'REST API', 'Node.JS', 'MongoDB'],
-                link: 'https://github.com/Athishinsta/E-commerce.git'
+                tech: ['React', 'Tailwindcss', 'axios', 'REST API', 'Node.JS', 'Express.js', 'MongoDB', 'Mongoose'],
+                link: 'https://github.com/Athishinsta/Mini-Ecommerce.git'
             },
             {
                 image: WebsiteImg4,

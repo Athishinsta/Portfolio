@@ -3,7 +3,7 @@
 import Logo1 from '../assets/html logo.png';
 import Logo2 from '../assets/css logo.png';
 import Logo3 from '../assets/javascript logo.png';
-import Logo4 from '../assets/typescript logo.png';
+import Logo4 from '../assets/logo4.png';
 import Logo5 from '../assets/react logo.png';
 import Logo6 from '../assets/tailwind logo.png';
 import Logo7 from '../assets/bootstrap logo.png';
@@ -25,20 +25,15 @@ export default function skills() {
                 name: "CSS",
                 color: Logo2,
             },
-
             {
                 name: "JavaScript",
                 color: Logo3,
             },
             {
-                name: "TypeScript",
-                color: Logo4,
-            },
-                        {
                 name: "React",
                 color: Logo5,
             },
-                        {
+            {
                 name: "Tailwind CSS",
                 color: Logo6,
             },
@@ -54,6 +49,10 @@ export default function skills() {
             {
                 name: "Java",
                 color: Logo9,
+            },
+            {
+                name: "Spring Boot",
+                color: Logo4,
             },
             {
                 name: "Github",
