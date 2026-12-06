@@ -8,7 +8,9 @@ export default function Hero() {
         Link2: "#projects"
     }
 
-    return <section className='flex flex-col md:flex-row px-5 pt-64 pb-52 md:pb-32 md:pt-48  bg-gradient-to-r from-[#0F2027] via-[#203A43] to-[#2C5364] justify-center' id="hero">
+    return <section className=' flex flex-col md:flex-row px-5 pt-64 pb-52 md:pb-32 md:pt-48  bg-gradient-to-r from-[#0F2027] via-[#203A43] to-[#2C5364] justify-center' id="hero">
+        <div className="inset-0 bg-[radial-gradient(ellipse_at_top,_hsl(var(--primary)/0.15)_0%,_transparent_50%)]" />
+      <div className=" inset-0 bg-[radial-gradient(ellipse_at_bottom_right,_hsl(var(--secondary)/0.1)_0%,_transparent_50%)]" />
         <div className=' py-5 h-fullull flex flex-col'>
             <h1 className='text-center text-white text-5xl md:text-5xl lg:text-7xl font-bold text-primary-foreground mb-4 md:mb-8'>Hi, I'm <span className='text-cyan-300'>Athish</span></h1>
             <p className='text-center text-cyan-300 menu1 md:text-xl text-primary-foreground mb-3 md:mb-6 font-medium opacity-90'>{config.subtitle}</p>

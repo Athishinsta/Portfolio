@@ -1,6 +1,7 @@
-import WebsiteImg1 from '../assets/freelance1.png';
-import WebsiteImg2 from '../assets/e-commerce.png';
-import WebsiteImg3 from '../assets/portfolio.png';
+import WebsiteImg1 from '../assets/skillexchange.png';
+import WebsiteImg2 from '../assets/expense-tracker.png';
+import WebsiteImg3 from '../assets/e-commerce.png';
+import WebsiteImg4 from '../assets/portfolio.png';
 import { FaArrowRight , FaGithub } from "react-icons/fa";
 
 export default function Projects() {
@@ -9,24 +10,31 @@ export default function Projects() {
         projects: [
             {
                 image: WebsiteImg1,
-                description: "Search according to your requirements and hire freelancers to get your work done.",
-                name: "Freelancing Website",
-                tech: ['HTML', 'CSS', 'Javascript', 'Python', 'MySQL'],
-                link: ''
+                description: "SkillExchange is a web-based platform that allows users to share their skills, explore skills, and connect with people who are interested in learning or exchanging skills.",
+                name: "SkillExchange Website",
+                tech: ['HTML5', 'CSS3', 'Javascript', 'Bootstrap', 'Java', 'Java-servlets', 'Apache Tomcat-9', 'JDBC', 'REST API', 'MySQL'],
+                link: 'https://github.com/Athishinsta/SkillExchange.git'
             },
             {
                 image: WebsiteImg2,
-                description: "Basic E-commerce Website for online shopping experience, Built with MERN Stack.",
-                name: "E-commerce Website",
-                tech: ['React', 'Tailwind', 'REST API', 'Node.JS', 'MongoDB'],
-                link: ''
+                description: "A web-based expense tracking application with category management, search, and filtering.",
+                name: "Expense Tracker Website",
+                tech: ['HTML5', 'CSS3', 'Javascript', 'Bootstrap', 'Java', 'Spring Boot', 'Apache Tomcat-9', 'JPA', 'REST API', 'MySQL'],
+                link: 'https://github.com/Athishinsta/Expense-Tracker.git'
             },
             {
                 image: WebsiteImg3,
+                description: "Basic E-commerce Website for online shopping experience, Built with MERN Stack.",
+                name: "E-commerce Website",
+                tech: ['React', 'Tailwindcss', 'REST API', 'Node.JS', 'MongoDB'],
+                link: 'https://github.com/Athishinsta/E-commerce.git'
+            },
+            {
+                image: WebsiteImg4,
                 description: "Portfolio Website , showcasing my skills and projects.",
                 name: "Portfolio Website",
-                tech: ['React', 'Tailwind', 'REST API', 'Node.JS'],
-                link: ''
+                tech: ['React', 'Tailwindcss', 'REST API', 'Node.JS'],
+                link: 'https://github.com/Athishinsta/Portfolio.git'
             },
 
         ]
