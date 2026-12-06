@@ -12,14 +12,14 @@ export default function Projects() {
                 image: WebsiteImg1,
                 description: "SkillExchange is a web-based platform that allows users to share their skills, explore skills, and connect with people who are interested in learning or exchanging skills.",
                 name: "SkillExchange Website",
-                tech: ['HTML5', 'CSS3', 'Javascript', 'Bootstrap', 'Java', 'Java-servlets', 'Apache Tomcat-9', 'JDBC', 'REST API', 'MySQL'],
+                tech: ['HTML5', 'CSS3', 'Javascript', 'Bootstrap', 'Java', 'Java-servlets', 'JDBC', 'REST API', 'MySQL'],
                 link: 'https://github.com/Athishinsta/SkillExchange.git'
             },
             {
                 image: WebsiteImg2,
                 description: "A web-based expense tracking application with category management, search, and filtering.",
                 name: "Expense Tracker Website",
-                tech: ['HTML5', 'CSS3', 'Javascript', 'Bootstrap', 'Java', 'Spring Boot', 'Apache Tomcat-9', 'JPA', 'REST API', 'MySQL'],
+                tech: ['HTML5', 'CSS3', 'Javascript', 'Bootstrap', 'Java', 'Spring Boot', 'JPA', 'REST API', 'MySQL'],
                 link: 'https://github.com/Athishinsta/Expense-Tracker.git'
             },
             {
